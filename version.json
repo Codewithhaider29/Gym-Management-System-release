@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.3",
-    "releaseNotes":  "Gym Management System v1.1.3 Release:\n- Official Inno Setup 6 Production Installer (.exe)\n- Full independent SaaS desktop architecture for HS Services Agency\n- Completely transparent brand icon (black background removed)\n- Strict product-level data isolation\n- Real registration profile synchronization into facility settings\n- Multi-Currency Support (PKR default, USD, CAD, GBP, EUR, AED, SAR, INR, AUD)\n- Dedicated ADMIN Testing Simulation module (5 \u0026 10 years test data generator)\n- Safe simulation data wipe preserving 100% of authentic gym records\n- Windows System Tray persistence with minimize-to-tray \u0026 quick actions\n- In-app Software Updates with SHA-256 integrity verification\n- 72-hour monotonic offline grace guard",
+    "version":  "1.2.0",
+    "releaseNotes":  "Gym Management System v1.2.0 Release:\n- 30-Day Attendance Analytics Line Chart with Athletic Red #E53935 design \u0026 4 KPI cards (Total, Daily Avg, Busiest, Lowest)\n- WhatsApp Membership Automation \u0026 Reminders (Expiring alerts, Promotions \u0026 Discounts, Message Templates, Message History, Bulk Messaging)\n- WhatsApp Integration \u0026 QR Code Connection workflow in Settings with DPAPI encryption\n- Background Automated Reminder Engine (7d, 3d, 1d, 0d, -3d milestones, duplicate prevention \u0026 opt-out)\n- Removed Topbar search bar, added Version display \u0026 dual-phase Agency Cloud Sync button\n- 6-Hour background automatic backup \u0026 cloud synchronization scheduler\n- User-created membership packages only (default sample packages cleaned up)\n- Fixed SQLite settings update undefined binding and local backup restore file path",
     "productCode":  "GYM_MGMT",
-    "sha256Hash":  "3B447FAF2962B28C3A8DAFDF1CCEF4A1186C46142443D1448C5FE9FE508E9ED7",
+    "sha256Hash":  "9182D269BEAF4AC35F8B32A9116BD8763B5AE528AEA4FEC12D95B279DC7760DB",
     "productName":  "Gym Management System",
-    "downloadUrl":  "https://www.hsservices.agency/downloads/gym/GymManagementSystem_Setup_v1.1.3.exe",
+    "downloadUrl":  "https://www.hsservices.agency/downloads/gym/GymManagementSystem_Setup_v1.2.0.exe",
     "minWindowsVersion":  "10.0",
-    "publishedAt":  "2026-11-29T17:35:21Z"
+    "publishedAt":  "2026-11-29T18:19:36Z"
 }
