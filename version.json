@@ -1,10 +1,17 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
+  "productName": "Gym Management System",
+  "productCode": "GYM_MGMT",
   "releaseDate": "2026-11-29",
-  "setupFileName": "GymManagementSystem_Setup_v1.1.0.exe",
-  "sizeBytes": 93377529,
-  "sha256": "3f3b4e9bdd9f49aad60c46f511e177a0fdda8ca40c12570c4ada8c6a3009cac9",
-  "sha256Hash": "3f3b4e9bdd9f49aad60c46f511e177a0fdda8ca40c12570c4ada8c6a3009cac9",
+  "publishedAt": "2026-11-29T14:42:46Z",
+  "setupFileName": "GymManagementSystem_Setup_v1.1.1.exe",
+  "sizeBytes": 93377540,
+  "sha256": "507C6FF6EF4F132C945927ADD5338B8AB08D82F2C0C7F6B9D71FAC1F88F5AB11",
+  "sha256Hash": "507C6FF6EF4F132C945927ADD5338B8AB08D82F2C0C7F6B9D71FAC1F88F5AB11",
+  "downloadUrl": "https://github.com/Codewithhaider29/Gym-Management-System-release/releases/download/v1.1.1/GymManagementSystem_Setup_v1.1.1.exe",
+  "minWindowsVersion": "10.0",
+  "channel": "Stable",
+  "releaseNotes": "Gym Management System v1.1.1 Production Release:\n- Inno Setup 6 Production Installer with SHA-256 integrity verification\n- Automatic update notification banner and centralized update manager\n- Optional Email and Home Address fields in Member Registration\n- Bulk Member Import/Export (.xlsx, .xls, .csv) with schema validation\n- Multi-Currency Financial Engine (PKR default, USD, EUR, GBP)\n- 10-Year Stress Testing Simulation Engine with isolated dataset\n- Windows System Tray persistence and minimize-to-tray",
   "features": [
     "Clean, uncluttered, intuitive sidebar navigation with direct screen access",
     "Automatic New Version Notification Banner with Remind Me Later option",
@@ -15,8 +22,5 @@
     "Multi-Currency Financial Engine (PKR default, USD, EUR, GBP)",
     "Offline Grace Guard with Clock-Rollback Protection",
     "10-Year Stress Testing Simulation Engine with safe data isolation"
-  ],
-  "productCode": "GYM_MGMT",
-  "channel": "Stable",
-  "publishedAt": "2026-11-29T14:38:01.268Z"
+  ]
 }

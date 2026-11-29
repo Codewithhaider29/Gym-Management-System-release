@@ -1,6 +1,6 @@
 # Gym Management System — Official Release Distribution
 
-[![Version](https://img.shields.io/badge/Release-v1.1.0-red.svg)](https://github.com/Codewithhaider29/Gym-Management-System-release)
+[![Version](https://img.shields.io/badge/Release-v1.1.1-red.svg)](https://github.com/Codewithhaider29/Gym-Management-System-release)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-blue.svg)](https://github.com/Codewithhaider29/Gym-Management-System-release)
 [![Build](https://img.shields.io/badge/Installer-Inno%20Setup%206-green.svg)](https://github.com/Codewithhaider29/Gym-Management-System-release)
 
@@ -12,10 +12,10 @@ Official production release distribution channel for the **Gym Management System
 
 | File Name | Version | Architecture | SHA-256 Checksum |
 |---|---|---|---|
-| `GymManagementSystem_Setup_v1.1.0.exe` | `1.1.0` | Windows (x64) | `a06334a8dfaa75264e1fea6f759b07f080874c400974220d770099183db96728` |
+| `GymManagementSystem_Setup_v1.1.1.exe` | `1.1.1` | Windows (x64) | `507c6ff6ef4f132c945927add5338b8ab08d82f2c0c7f6b9d71fac1f88f5ab11` |
 
 ### 🚀 How to Install
-1. Download **`GymManagementSystem_Setup_v1.1.0.exe`** from this repository or the [Releases tab](https://github.com/Codewithhaider29/Gym-Management-System-release/releases).
+1. Download **`GymManagementSystem_Setup_v1.1.1.exe`** from this repository or the [Releases tab](https://github.com/Codewithhaider29/Gym-Management-System-release/releases).
 2. Double-click the `.exe` file to start the installation wizard.
 3. Select your installation folder (default: `C:\Program Files\Gym Management System`).
 4. Click **Install**.
@@ -23,7 +23,7 @@ Official production release distribution channel for the **Gym Management System
 
 ---
 
-## 🌟 What's New in v1.1.0
+## 🌟 What's New in v1.1.1
 
 - **Optional Email & Home Address:** Register gym members instantly at the front desk without requiring email or home address.
 - **Bulk Member Import & Export:**
@@ -43,11 +43,11 @@ Official production release distribution channel for the **Gym Management System
 
 To verify the integrity of the downloaded installer in Windows PowerShell:
 ```powershell
-Get-FileHash -Algorithm SHA256 .\GymManagementSystem_Setup_v1.1.0.exe
+Get-FileHash -Algorithm SHA256 .\GymManagementSystem_Setup_v1.1.1.exe
 ```
 Expected hash:
 ```
-A06334A8DFAA75264E1FEA6F759B07F080874C400974220D770099183DB96728
+507C6FF6EF4F132C945927ADD5338B8AB08D82F2C0C7F6B9D71FAC1F88F5AB11
 ```
 
 ---
