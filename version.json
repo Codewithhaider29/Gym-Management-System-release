@@ -1,10 +1,10 @@
 {
-    "version":  "1.2.0",
-    "releaseNotes":  "Gym Management System v1.2.0 Release:\n- 30-Day Attendance Analytics Line Chart with Athletic Red #E53935 design \u0026 4 KPI cards (Total, Daily Avg, Busiest, Lowest)\n- WhatsApp Membership Automation \u0026 Reminders (Expiring alerts, Promotions \u0026 Discounts, Message Templates, Message History, Bulk Messaging)\n- WhatsApp Integration \u0026 QR Code Connection workflow in Settings with DPAPI encryption\n- Background Automated Reminder Engine (7d, 3d, 1d, 0d, -3d milestones, duplicate prevention \u0026 opt-out)\n- Removed Topbar search bar, added Version display \u0026 dual-phase Agency Cloud Sync button\n- 6-Hour background automatic backup \u0026 cloud synchronization scheduler\n- User-created membership packages only (default sample packages cleaned up)\n- Fixed SQLite settings update undefined binding and local backup restore file path",
+    "version":  "2.0.1",
+    "releaseNotes":  "Gym Management System v2.0.1 Release:\n- 30-Day Attendance Analytics Line Chart with Athletic Red #E53935 design \u0026 4 KPI cards (Total, Daily Avg, Busiest, Lowest)\n- WhatsApp Membership Automation \u0026 Reminders (Expiring alerts, Promotions \u0026 Discounts, Message Templates, Message History, Bulk Messaging)\n- WhatsApp Integration \u0026 QR Code Connection workflow in Settings with DPAPI encryption\n- Background Automated Reminder Engine (7d, 3d, 1d, 0d, -3d milestones, duplicate prevention \u0026 opt-out)\n- Removed Topbar search bar, added Version display \u0026 dual-phase Agency Cloud Sync button\n- 6-Hour background automatic backup \u0026 cloud synchronization scheduler\n- User-created membership packages only (default sample packages cleaned up)\n- Fixed SQLite settings update undefined binding and local backup restore file path",
     "productCode":  "GYM_MGMT",
-    "sha256Hash":  "9182D269BEAF4AC35F8B32A9116BD8763B5AE528AEA4FEC12D95B279DC7760DB",
+    "sha256Hash":  "07F6993B5DBCABB4241D15B3AD24BCEF2AD5D597AEE52C8DF34B2081AC2B57BD",
     "productName":  "Gym Management System",
-    "downloadUrl":  "https://www.hsservices.agency/downloads/gym/GymManagementSystem_Setup_v1.2.0.exe",
+    "downloadUrl":  "https://www.hsservices.agency/downloads/gym/GymManagementSystem_Setup_v2.0.1.exe",
     "minWindowsVersion":  "10.0",
-    "publishedAt":  "2026-11-29T18:19:36Z"
+    "publishedAt":  "2026-11-29T18:47:14Z"
 }
