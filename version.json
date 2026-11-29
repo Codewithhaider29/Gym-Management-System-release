@@ -1,10 +1,22 @@
 {
-    "version":  "1.1.0",
-    "releaseNotes":  "Gym Management System v1.1.0 Release:\n- Official Inno Setup 6 Production Installer (.exe)\n- Full independent SaaS desktop architecture for HS Services Agency\n- Completely transparent brand icon (black background removed)\n- Strict product-level data isolation\n- Real registration profile synchronization into facility settings\n- Multi-Currency Support (PKR default, USD, CAD, GBP, EUR, AED, SAR, INR, AUD)\n- Dedicated ADMIN Testing Simulation module (5 \u0026 10 years test data generator)\n- Safe simulation data wipe preserving 100% of authentic gym records\n- Windows System Tray persistence with minimize-to-tray \u0026 quick actions\n- In-app Software Updates with SHA-256 integrity verification\n- 72-hour monotonic offline grace guard",
-    "productCode":  "GYM_MGMT",
-    "sha256Hash":  "B1A9ADBA311E6D2AA0D3F0A71A4E944B37DAFE5192680E1C17C6503CEEAFB638",
-    "productName":  "Gym Management System",
-    "downloadUrl":  "https://www.hsservices.agency/downloads/gym/GymManagementSystem_Setup_v1.1.0.exe",
-    "minWindowsVersion":  "10.0",
-    "publishedAt":  "2026-11-29T13:56:47Z"
+  "version": "1.1.0",
+  "releaseDate": "2026-11-29",
+  "setupFileName": "GymManagementSystem_Setup_v1.1.0.exe",
+  "sizeBytes": 93381989,
+  "sha256": "810d9ed242f0da2d5246ba14989b69e3457643f4a20263eb9ecc1b1dd51417bb",
+  "sha256Hash": "810d9ed242f0da2d5246ba14989b69e3457643f4a20263eb9ecc1b1dd51417bb",
+  "features": [
+    "Automatic New Version Notification Banner with Remind Me Later option",
+    "7-Category Structured Sidebar Navigation (Collapsible with icon tooltips)",
+    "Comprehensive About Section with Live Dynamic Specs & HS Services Agency attribution",
+    "Centralized Software Updates inside About section with SHA-256 verification",
+    "Optional Email & Home Address for Member Registration",
+    "Bulk Member Import & Export (Excel .xlsx, .xls, CSV) with live preview",
+    "Multi-Currency Financial Engine (PKR default, USD, EUR, GBP)",
+    "Offline Grace Guard with Clock-Rollback Protection",
+    "10-Year Stress Testing Simulation Engine with safe data isolation"
+  ],
+  "productCode": "GYM_MGMT",
+  "channel": "Stable",
+  "publishedAt": "2026-11-29T14:24:49.031Z"
 }
