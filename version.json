@@ -13,5 +13,6 @@
     "10-Year Historical Stress Testing Simulation Engine",
     "System Tray Minimization & Instant Scanner Check-in"
   ],
-  "productCode": "GYM_MGMT"
+  "productCode": "GYM_MGMT",
+  "sha256Hash": "a06334a8dfaa75264e1fea6f759b07f080874c400974220d770099183db96728"
 }
