@@ -2,13 +2,13 @@
   "version": "1.1.0",
   "releaseDate": "2026-11-29",
   "setupFileName": "GymManagementSystem_Setup_v1.1.0.exe",
-  "sizeBytes": 93381989,
-  "sha256": "810d9ed242f0da2d5246ba14989b69e3457643f4a20263eb9ecc1b1dd51417bb",
-  "sha256Hash": "810d9ed242f0da2d5246ba14989b69e3457643f4a20263eb9ecc1b1dd51417bb",
+  "sizeBytes": 93377529,
+  "sha256": "3f3b4e9bdd9f49aad60c46f511e177a0fdda8ca40c12570c4ada8c6a3009cac9",
+  "sha256Hash": "3f3b4e9bdd9f49aad60c46f511e177a0fdda8ca40c12570c4ada8c6a3009cac9",
   "features": [
+    "Clean, uncluttered, intuitive sidebar navigation with direct screen access",
     "Automatic New Version Notification Banner with Remind Me Later option",
-    "7-Category Structured Sidebar Navigation (Collapsible with icon tooltips)",
-    "Comprehensive About Section with Live Dynamic Specs & HS Services Agency attribution",
+    "Comprehensive About Section with live system specs & HS Services Agency attribution",
     "Centralized Software Updates inside About section with SHA-256 verification",
     "Optional Email & Home Address for Member Registration",
     "Bulk Member Import & Export (Excel .xlsx, .xls, CSV) with live preview",
@@ -18,5 +18,5 @@
   ],
   "productCode": "GYM_MGMT",
   "channel": "Stable",
-  "publishedAt": "2026-11-29T14:24:49.031Z"
+  "publishedAt": "2026-11-29T14:38:01.268Z"
 }
