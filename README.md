@@ -12,7 +12,7 @@ Official production release distribution channel for the **Gym Management System
 
 | File Name | Version | Architecture | SHA-256 Checksum |
 |---|---|---|---|
-$12.0.3` | Windows (x64) | `98390790DFD7F6DA6D3F480DDE52AA2A914CA1892384A82427379391AD3BD987` |
+$12.0.3` | Windows (x64) | `1DAD7B04147EEFA2DBD1196C05834CE68B782DE46AC5429EE74F6C447024FDE2` |
 
 ### 🚀 How to Install
 1. Download **`GymManagementSystem_Setup_v2.0.3.exe`** from this repository or the [Releases tab](https://github.com/Codewithhaider29/Gym-Management-System-release/releases).
@@ -46,7 +46,7 @@ Get-FileHash -Algorithm SHA256 .\GymManagementSystem_Setup_v2.0.3.exe
 ```
 Expected hash:
 ```
-98390790DFD7F6DA6D3F480DDE52AA2A914CA1892384A82427379391AD3BD987
+1DAD7B04147EEFA2DBD1196C05834CE68B782DE46AC5429EE74F6C447024FDE2
 ```
 
 ---
@@ -54,6 +54,7 @@ Expected hash:
 ## 📞 Support & Inquiries
 
 For license activation, cloud synchronization, and agency support, contact **HS Services Agency**.
+
 
 
 
