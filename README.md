@@ -46,7 +46,7 @@ Get-FileHash -Algorithm SHA256 .\GymManagementSystem_Setup_v2.0.3.exe
 ```
 Expected hash:
 ```
-0AB56E1A1F46F5CF2913B4B353033DC80601B6263C7D8C3A9B764B74F23CCB4F
+A6F6F04F6E9C24957C4D3E78280865A210140C980A8D08AF71E5BB0C3A2F2898
 ```
 
 ---
@@ -54,4 +54,5 @@ Expected hash:
 ## 📞 Support & Inquiries
 
 For license activation, cloud synchronization, and agency support, contact **HS Services Agency**.
+
 
