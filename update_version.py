@@ -177,14 +177,15 @@ def update_all_files(root_dir: Path, release_dir: Path, new_ver: str, old_ver: s
     # Check if old setup executable exists in release folder and can be renamed
     old_installer_path = release_dir / f"GymManagementSystem_Setup_v{old_ver}.exe"
     if old_installer_path.exists() and not installer_path.exists():
-        print(f"  {Colors.YELLOW}Found existing installer: {old_installer_path.name}")
-        try:
-            choice = input(f"  Rename {old_installer_path.name} to {setup_file_name}? (Y/n): ").strip().lower()
-            if choice in ("", "y", "yes"):
-                old_installer_path.rename(installer_path)
-                print(f"  {Colors.GREEN}✓ Renamed installer to {setup_file_name}{Colors.RESET}")
-        except Exception as e:
-            print(f"  {Colors.DIM}  (Could not rename installer: {e}){Colors.RESET}")
+        if sys.stdin.isatty() and len(sys.argv) <= 1:
+            print(f"  {Colors.YELLOW}Found existing installer: {old_installer_path.name}")
+            try:
+                choice = input(f"  Rename {old_installer_path.name} to {setup_file_name}? (Y/n): ").strip().lower()
+                if choice in ("", "y", "yes"):
+                    old_installer_path.rename(installer_path)
+                    print(f"  {Colors.GREEN}✓ Renamed installer to {setup_file_name}{Colors.RESET}")
+            except Exception as e:
+                print(f"  {Colors.DIM}  (Could not rename installer: {e}){Colors.RESET}")
 
     sha256_hash = compute_sha256(installer_path) if installer_path.exists() else ""
     size_bytes = installer_path.stat().st_size if installer_path.exists() else 0
