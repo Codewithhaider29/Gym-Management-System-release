@@ -1,13 +1,13 @@
 ﻿{
-    "version":  "2.0.3",
+    "version":  "2.1.0",
     "productName":  "Gym Management System",
     "productCode":  "GYM_MGMT",
-    "releaseNotes":  "Gym Management System v2.0.3 Release:\n- 30-Day Attendance Analytics Line Chart and KPI cards\n- WhatsApp Membership Automation and Reminders\n- WhatsApp QR Connection workflow with DPAPI encryption\n- Background Automated Reminder Engine with opt-out protection\n- Two-Repository Automated Release Pipeline and GitHub Releases\n- Automated Update System with version.json and SHA-256 verification\n- 6-Hour background backup and cloud synchronization scheduler",
-    "downloadUrl":  "https://github.com/Codewithhaider29/Gym-Management-System-release/releases/download/v2.0.3/GymManagementSystem_Setup_v2.0.3.exe",
+    "releaseNotes":  "Gym Management System v2.1.0 Release:\n- 30-Day Attendance Analytics Line Chart and KPI cards\n- WhatsApp Membership Automation and Reminders\n- WhatsApp QR Connection workflow with DPAPI encryption\n- Background Automated Reminder Engine with opt-out protection\n- Two-Repository Automated Release Pipeline and GitHub Releases\n- Automated Update System with version.json and SHA-256 verification\n- 6-Hour background backup and cloud synchronization scheduler",
+    "downloadUrl":  "https://github.com/Codewithhaider29/Gym-Management-System-release/releases/download/v2.1.0/GymManagementSystem_Setup_v2.1.0.exe",
     "minWindowsVersion":  "10.0",
-    "publishedAt":  "2026-12-04T15:25:16Z",
+    "publishedAt":  "2026-12-04T17:32:24Z",
     "releaseDate":  "2026-12-04",
-    "sha256Hash":  "A67330EADC9331283B0285AE58C3E7D8867A8140ABD8BF44E4D7D6966110200C",
-    "sha256":  "A67330EADC9331283B0285AE58C3E7D8867A8140ABD8BF44E4D7D6966110200C",
-    "sizeBytes":  93716753
+    "sha256Hash":  "3E7994566A740A5F81594E61DEA50A7CC78FE40520ED5BEBF04CA12706D6F55D",
+    "sha256":  "3E7994566A740A5F81594E61DEA50A7CC78FE40520ED5BEBF04CA12706D6F55D",
+    "sizeBytes":  93722287
 }
